@@ -1,0 +1,23 @@
+# Large raster data (GeoTIFFs)
+*.tif
+*.tif.aux.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Validation / inspection outputs
+*_validation_patches.png
+*_visual_chips.png
+*_visual_verdicts.csv
+coverage_audit.txt
+
+# Admin boundaries (downloaded data)
+geoBoundaries-IDN-ADM2-all/
+
+patches/
+runs/
+
+# Local model artifacts
+result/model/*.pt
